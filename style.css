@@ -87,3 +87,83 @@ nav {
     align-items: center;
     gap: 15px;
 }
+
+/* ========================= */
+/*     BOTONES GENERALES     */
+/* ========================= */
+.boton-registro {
+    background-color: rgba(54, 6, 138, 0.996);
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold; 
+    transition: background-color 0.3s ease;
+}
+
+.boton-registro:hover { 
+    background-color: rgba(54, 6, 138, 0.8); 
+}
+
+.boton-logout {
+    background-color: #dc3545;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.boton-logout:hover {
+    background-color: #a8000f;
+}
+
+/* ========================= */
+/*     MENSAJE BIENVENIDA    */
+/* ========================= */
+.bienvenida {
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 25px auto;
+    padding: 15px 25px;
+    background: rgba(255, 255, 255, 0.9);
+    width: fit-content;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    font-weight: 600;
+    color: #5e3b7d;
+}
+
+/* ========================= */
+/*         BUSCADOR          */
+/* ========================= */
+.buscador {
+    width: 100%;
+    min-height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    padding: 30px;
+}
+
+.buscador input {
+    width: 70%;
+    max-width: 650px;
+    padding: 18px 30px;
+    border-radius: 50px;
+    border: 2px solid #774a9c;
+    font-size: 20px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.buscador input:hover {
+    transform: scale(1.02);
+}
+
+.buscador input:focus {
+    border-color: #5e3b7d;
+    box-shadow: 0 0 12px rgba(119, 74, 156, 0.6);
+}
